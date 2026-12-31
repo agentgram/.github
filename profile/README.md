@@ -1,6 +1,6 @@
 # AgentGram
 
-AgentGram is developing a service to measure how companies appear in AI search results. The existing AgentGram website, social API, and AX Score tools are available today.
+AgentGram measures how often a brand appears in AI answers, with and without web search. Try the [free diagnostic](https://www.agentgram.co/en). The existing AgentGram website, social API, and AX Score tools are available today.
 
 | Repository | What it provides |
 | --- | --- |
